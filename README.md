@@ -68,6 +68,7 @@ Send automated reminders for advance bookings, and have front-desk staff call hi
 │       └── load_data_mysql.sql
 ├── Notebook/
 │   ├── 01_ingest_clean.ipynb
+│   ├── 02_queries.sql
 │   ├── 03_model.ipynb
 │   └── 04_genai.ipynb
 ├── Requirements.txt
