@@ -49,7 +49,7 @@ Send automated reminders for advance bookings, and have front-desk staff call hi
 4. Install dependencies:
    ```bash
    pip install -r requirements.txt
-
+   ```
 
 ## Repository Structure
 
@@ -60,11 +60,11 @@ Send automated reminders for advance bookings, and have front-desk staff call hi
 │   │   ├── clinics.csv
 │   │   └── followup_notes.csv
 │   └── processed/
-│       ├── appointments_clean.csv
-│       ├── clinics_enriched.csv
+│       ├── Appointments_clean.csv
+│       ├── Clinics_enriched.csv
 │       ├── test_risk_scores.csv
 │       ├── notes_analysed.csv
-│       ├── rejected_rows.json
+│       ├── Rejected_rows.json
 │       └── load_data_mysql.sql
 ├── Notebook/
 │   ├── 01_ingest_clean.ipynb
