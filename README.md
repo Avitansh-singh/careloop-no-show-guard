@@ -56,9 +56,9 @@ Send automated reminders for advance bookings, and have front-desk staff call hi
 ```text
 ├── Data/
 │   ├── raw/
-│   │   ├── appointments.csv
-│   │   ├── clinics.csv
-│   │   └── followup_notes.csv
+│   │   ├── Appointments.csv
+│   │   ├── Clinics.csv
+│   │   └── Followup_notes.csv
 │   └── processed/
 │       ├── Appointments_clean.csv
 │       ├── Clinics_enriched.csv
