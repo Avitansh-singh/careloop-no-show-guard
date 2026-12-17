@@ -70,6 +70,6 @@ Send automated reminders for advance bookings, and have front-desk staff call hi
 │   ├── 01_ingest_clean.ipynb
 │   ├── 03_model.ipynb
 │   └── 04_genai.ipynb
-├── requirements.txt
+├── Requirements.txt
 └── README.md
 ```
